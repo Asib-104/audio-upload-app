@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/audio-upload-app/static/js/main.c7f4ffb8.js",
+    "index.html": "/audio-upload-app/index.html",
+    "main.c7f4ffb8.js.map": "/audio-upload-app/static/js/main.c7f4ffb8.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.c7f4ffb8.js"
+  ]
+}
